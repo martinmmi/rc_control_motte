@@ -66,9 +66,18 @@ static constexpr uint8_t LORA_SYNC_WORD = 0x12;
 static constexpr int8_t LORA_TX_POWER_DBM = 10;
 static constexpr uint16_t LORA_PREAMBLE = 8;
 
-SX1276 radio = new Module(PIN_LORA_CS, PIN_LORA_DIO0, PIN_LORA_RST, RADIOLIB_NC);
+SX1276 radio = new Module(
+  PIN_LORA_CS,
+  PIN_LORA_DIO0,
+  PIN_LORA_RST,
+  RADIOLIB_NC
+);
+
 U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(
-  U8G2_R0, U8X8_PIN_NONE, PIN_OLED_SCL, PIN_OLED_SDA
+  U8G2_R0,
+  U8X8_PIN_NONE,
+  PIN_OLED_SCL,
+  PIN_OLED_SDA
 );
 
 //////////////////////////////////////////////////////////////////////
